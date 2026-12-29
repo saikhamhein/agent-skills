@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tactile Editorial UI"
+  short_description: "Design material-led interfaces with type, depth and detail"
+  default_prompt: "Use $tactile-editorial-ui to design a responsive interface with a tactile specimen, clear controls and a technical illustration."

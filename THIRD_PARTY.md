@@ -29,6 +29,10 @@ Inspired by [Alpha Rolie — Building a robot with Codex](https://alpha-rolie-bu
 
 General engineering guidance informed by practical electronics and mechanical design work. Examples illustrate reusable checks; they do not supply validated ratings or universal component choices.
 
+## Tactile Editorial UI
+
+The [case notes](skills/tactile-editorial-ui/references/cases.md) credit visual references from Kseniya Artman, Gil Huybrecht, Filatov Design, Aria Magic Voice, WyseKNIGHT Studios and Mykola Harmash. The guidance, CSS and typography specimen are original work. No third-party screenshots, designs or font files are redistributed. The specimen uses Bodoni Moda, DM Sans, Barlow Condensed and IBM Plex Sans. Supply fonts under their applicable licenses.
+
 ## Scope
 
 Preserve the linked upstream MIT notices with redistributed copies or substantial portions of the adapted material. Dependencies and external reference assets remain subject to their own licenses. Names and links identify sources, not endorsement. This list is not a claim that every underlying idea originated with the repository owner.
