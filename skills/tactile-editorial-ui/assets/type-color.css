@@ -1,0 +1,65 @@
+/* Load licensed faces through the project. No bundled fonts or network requests. */
+[data-plate="cloth"] {
+  color-scheme: light;
+  --stock: #F4F1E9;
+  --ink: #16263D;
+  --caption: #526072;
+  --signal: #A43720;
+  --material: #304D80;
+  --display: "Bodoni Moda", Georgia, serif;
+  --ui: "DM Sans", system-ui, sans-serif;
+  --weight: 400;
+  --tracking: -0.035em;
+  --leading: 1.13;
+}
+
+[data-plate="metal"] {
+  color-scheme: dark;
+  --stock: #161C21;
+  --ink: #F0EFE8;
+  --caption: #A8B6C0;
+  --signal: #B9DDD1;
+  --material: #CB7949;
+  --display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --ui: "IBM Plex Sans", system-ui, sans-serif;
+  --weight: 700;
+  --tracking: -0.012em;
+  --leading: 1.06;
+}
+
+:where([data-plate="cloth"], [data-plate="metal"]) {
+  background-color: var(--stock);
+  color: var(--ink);
+  font: 400 1rem/1.5 var(--ui);
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-title {
+  font: var(--weight) clamp(2.5rem, 6vw, 5rem)/var(--leading) var(--display);
+  letter-spacing: var(--tracking);
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-caption {
+  color: var(--caption);
+  font: 400 0.9375rem/1.45 var(--ui);
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-reading {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-option {
+  background-color: var(--stock);
+  color: var(--ink);
+  border: 0;
+  font: inherit;
+  padding: 0.5rem 0.75rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-option[aria-pressed="true"] {
+  color: var(--signal);
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+:where([data-plate="cloth"], [data-plate="metal"]) .plate-option:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}

@@ -1,6 +1,6 @@
 # Agent Skills: DeepSeek Delegation for Codex and Claude Code, Electronics, CAD and Animation
 
-My personal collection of agent skills for coding delegation, electronics, CAD, video production and educational animation. I created and adapted these for my own projects and working preferences, and share them in case they are useful to others.
+My personal collection of agent skills for coding delegation, electronics, CAD, interface design, video production and educational animation. I created and adapted these for my own projects and working preferences, and share them in case they are useful to others.
 
 ## DeepSeek delegation for Codex and Claude Code
 
@@ -78,6 +78,7 @@ Move fast, learn from small failures, and iterate. Start with the smallest usefu
 - [Robot CAD Iteration](skills/robot-cad-iteration/SKILL.md): preview-first robot design, short feedback rounds, focused functional checks and revision-linked project logs.
 - [FFrames Motion Studio](skills/fframes-motion-studio/SKILL.md): native FFrames production guidance, visual-style catalogs, planning and encoded-video checks.
 - [Image Motion Education](skills/image-motion-education/SKILL.md): educational animation from still artwork, purposeful character actions and image-processing helpers.
+- [Tactile Editorial UI](skills/tactile-editorial-ui/SKILL.md) combines subject-specific materials, technical illustration and usable controls. See the [type and color preview](docs/tactile-editorial-ui.png) and [pairing guide](skills/tactile-editorial-ui/references/type-color.md).
 
 ## Use
 
